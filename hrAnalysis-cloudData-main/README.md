@@ -1,12 +1,12 @@
-# 📊 HR Analytics Project
+#  HR Analytics Project
 
-## 🎯 Project Overview
+##  Project Overview
 
 A comprehensive data analytics project focused on analyzing human resources data and predicting employee attrition. This project combines data analysis and machine learning techniques to extract valuable insights that help HR management make data-driven decisions.
 
-**🔗 Cloud Integration**: This project is integrated with **Databricks** for cloud-based data processing. All outputs (models, reports, and visualizations) are stored and managed in Databricks.
+** Cloud Integration**: This project is integrated with **Databricks** for cloud-based data processing. All outputs (models, reports, and visualizations) are stored and managed in Databricks.
 
-## 📋 Key Objectives
+##  Key Objectives
 
 - **Predict Employee Attrition**: Build predictive models to identify employees at risk of leaving
 - **Performance Analysis**: Measure and analyze various employee performance metrics
@@ -14,7 +14,7 @@ A comprehensive data analytics project focused on analyzing human resources data
 - **Extract Insights**: Discover patterns and factors affecting employee attrition
 - **Decision Support**: Provide interactive dashboards for easy decision-making
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 hrAnalysis-cloudData/
@@ -51,7 +51,7 @@ hrAnalysis-cloudData/
 └── labs/                             # Experiments and Testing Files
 ```
 
-## 🛠️ Technologies and Libraries Used
+## Technologies and Libraries Used
 
 - **Python 3.8+**: Core programming language
 - **Pandas**: Data manipulation and analysis
@@ -61,7 +61,7 @@ hrAnalysis-cloudData/
 - **Power BI**: Interactive dashboards
 - **Databricks**: Cloud platform for data processing and storage
 
-## ☁️ Databricks Integration
+##  Databricks Integration
 
 This project leverages **Databricks** as the primary cloud platform for:
 - **Data Processing**: Distributed data processing and transformation
@@ -76,14 +76,14 @@ All project outputs are automatically generated and stored in Databricks:
 - 📋 Processed datasets
 - 📉 Visualizations and charts
 
-## 📊 Dataset Used
+##  Dataset Used
 
 The project uses the HR Employee Attrition dataset which includes:
 - Employee information (age, salary, job title, etc.)
 - Performance and job satisfaction metrics
 - Employee attrition status (left or stayed)
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### Installation Requirements
 
@@ -131,14 +131,5 @@ All project outputs are generated and stored in **Databricks**:
    - Cleaned and feature-engineered datasets
    - Model predictions and scores
 
-## 👥 Project Team
-
-A collaborative project by Computer Science Year 2, Semester 2 students
-
-## 📝 License and Notes
-
-This project is for educational and analytical purposes.
-
----
 
 **Last Updated**: May 2026
