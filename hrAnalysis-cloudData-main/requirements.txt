@@ -1,0 +1,14 @@
+# Data + ML
+pandas
+numpy
+scipy
+scikit-learn
+joblib
+pyspark
+
+# Plotting
+matplotlib
+seaborn
+
+# Markdown tables
+tabulate
